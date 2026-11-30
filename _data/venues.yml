@@ -1,0 +1,10 @@
+# Optional styling for the venue badge next to each publication.
+# The key must match the "abbr" field of an entry in _bibliography/papers.bib.
+# "url" makes the badge a link; "color" changes its background color.
+#
+# "MICRO":
+#   url: https://example.org/
+#   color: "#00369f"
+
+"DATE":
+  url: https://www.date-conference.com/

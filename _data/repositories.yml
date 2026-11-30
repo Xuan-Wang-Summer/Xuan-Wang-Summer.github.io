@@ -1,0 +1,7 @@
+# Used only if you add a repositories page (see the al-folio documentation).
+github_users:
+  - Xuan-Wang-Summer
+
+repo_description_lines_max: 2
+
+github_repos: []

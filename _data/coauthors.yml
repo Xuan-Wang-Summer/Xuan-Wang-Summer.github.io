@@ -1,0 +1,11 @@
+# Co-authors listed here get a link on their name in the publication list.
+# The key is the last name in lower case without accents; "firstname" lists the
+# spellings of the first name that appear in _bibliography/papers.bib.
+#
+# "zhou":
+#   - firstname: ["Minxuan"]
+#     url: https://example.edu/~mzhou
+
+"rosing":
+  - firstname: ["Tajana", "Tajana S.", "Tajana Simunic"]
+    url: https://cseweb.ucsd.edu/~trosing/

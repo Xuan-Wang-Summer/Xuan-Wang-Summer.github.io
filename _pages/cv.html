@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 4
+# The CV nav link goes straight to the PDF. To restore the generated CV page
+# (built from _data/cv.yml), use `layout: cv`, `cv_format: rendercv` and remove the redirect below.
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CV</title>
+    <link rel="canonical" href="{{ '/assets/pdf/cv.pdf' | relative_url }}">
+    <meta http-equiv="refresh" content="0; url={{ '/assets/pdf/cv.pdf' | relative_url }}">
+  </head>
+  <body>
+    <p><a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">Download CV (PDF)</a></p>
+  </body>
+</html>

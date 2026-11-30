@@ -1,0 +1,5 @@
+# Citation counts for the optional Google Scholar badge on publications.
+# Not used unless a paper in _bibliography/papers.bib has a google_scholar_id field.
+metadata:
+  last_updated: "2026-11-26"
+papers: {}
